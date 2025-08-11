@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_detail" value="name:DetailID;datatype:int,name:PenjualanID;datatype:int,name:ProdukID;datatype:int,name:JumlahProduk;datatype:int,name:SubTotal;datatype:real" />
+</info>

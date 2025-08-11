@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_penjualan" value="name:PenjualanID;datatype:int,name:TanggalPenjualan;datatype:date,name:TotalHarga;datatype:real,name:PelangganID;datatype:int" />
+</info>

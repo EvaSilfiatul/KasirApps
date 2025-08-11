@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_delete" value="name:PelangganID;datatype:int,name:NamaPelanggan;datatype:string,name:Alamat;datatype:blob,name:NomorTelephone;datatype:string" />
+</info>
